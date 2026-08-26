@@ -1,0 +1,24 @@
+# Unity-generated directories
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Local IDE files
+.vs/
+.idea/
+node_modules/
+*.csproj.user
+*.suo
+
+# Builds and crash reports
+[Bb]uild/
+[Bb]uilds/
+sysinfo.txt
+*.stacktrace
+
+# Operating-system metadata
+.DS_Store
+._*
+Thumbs.db

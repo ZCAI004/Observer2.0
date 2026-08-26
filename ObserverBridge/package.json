@@ -1,0 +1,21 @@
+{
+  "name": "observer-bridge",
+  "version": "1.0.0",
+  "description": "Local HTTP-to-OSC bridge for Observer 2.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Zijun Cai",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "osc": "^2.4.5"
+  },
+  "overrides": {
+    "ws": "8.21.0"
+  }
+}
