@@ -9,6 +9,9 @@
 .vs/
 .idea/
 node_modules/
+*.csproj
+*.sln
+*.slnx
 *.csproj.user
 *.suo
 
